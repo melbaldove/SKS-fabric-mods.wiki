@@ -1,3 +1,5 @@
+This is a guide on how to connect to the Progatory Modded Minecraft Server.
+
 # Requirements
 
 * Minecraft 1.18.2 with Fabric
