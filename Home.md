@@ -30,6 +30,8 @@ This is a guide on how to connect to the Progatory Modded Minecraft Server.
 
 As soon as the client is first set up, there will be conflicts on key binds due to the mods installed. Configure the key binds by navigating to the game menu: **Options...** > **Controls...** > **Key Binds...**
 
+Unbind keys by clicking on the button with the bound key, and press `Esc`.
+
 ## Default Controls
 
 The following is the minimum set of bindings needed in order to properly play Minecraft. Unbind other actions that have conflicting controls with these. Depending on the mods to be used, the player is expected to add key binds to other controls by themself.
