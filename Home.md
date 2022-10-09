@@ -6,7 +6,7 @@ This is a guide on how to connect to the Progatory Modded Minecraft Server.
 * Git
 * Minecraft launcher of choice (TLauncher, etc)
 
-# Installation
+# Installation and Setup
 
 1. Navigate to your Minecraft instance (typically the `.minecraft` directory under your user folder)
 2. Clone this repo (delete the `mods` folder if it is present, or back it up for later)
@@ -15,13 +15,16 @@ This is a guide on how to connect to the Progatory Modded Minecraft Server.
    git clone https://github.com/MelbyBaldove/SKS-fabric-mods.git mods
    ```
 3. Delete or back up the `config` folder. Fabric will write default configs here.
-4. Run the game and connect to `sks42069.1337srv.com`.
+4. Set up your key bindings first. See [Key Binds](#key-binds) for details.
+5. Tell us your username for whitelisting.
+6. Run the game and connect to `sks42069.1337srv.com`.
+7. Request to be invited to the **Progatory** party.
+8. As soon as the invite is sent to you, open the chat and click on "Accept" to join the party.
 
 # Notes
 
-* You will need to properly configure your key bindings because the default config somehow makes conflicting keybinds. See [Key Binds](#key-binds) for configuration details.
-* Please tell us your username so we can whitelist it from the server. Also note that setting your username may vary with your launcher. Follow the steps on your launcher to properly set a username/account credentials.
-* Also tell us if you have already joined so we can join you in the party as there is an FTB Chunks perimeter around spawn that keeps unauthorized players from griefing. Once you have been invited, please don't grief and keep a nice environment for playing :)
+* The process of setting your username may vary with your launcher and authentication method. Follow the steps on your launcher to properly set a username/account credentials.
+* There is an FTB Chunks perimeter for the Progatory party around the base that keeps unauthorized players from griefing. Once you have been invited, please don't grief and keep a nice environment for playing :)
 
 # Key Binds
 
@@ -29,11 +32,11 @@ As soon as the client is first set up, there will be conflicts on key binds due 
 
 ## Default Controls
 
-The following are the minimum set of controls needed in order to properly play Minecraft. Depending on the mods to be used, the player is expected to add key binds to other controls by themself.
+The following is the minimum set of bindings needed in order to properly play Minecraft. Unbind other actions that have conflicting controls with these. Depending on the mods to be used, the player is expected to add key binds to other controls by themself.
 
 ### Movement
 
-| Control                | Default Bind  |
+| Action                 | Default Bind  |
 |------------------------|---------------|
 | Jump                   | Space         |
 | Sneak                  | Left Shift    |
@@ -45,7 +48,7 @@ The following are the minimum set of controls needed in order to properly play M
 
 ### Gameplay
 
-| Control                | Default Bind  |
+| Action                 | Default Bind  |
 |------------------------|---------------|
 | Attack/Destroy         | Left Button   |
 | Pick Block             | Middle Button |
@@ -53,7 +56,7 @@ The following are the minimum set of controls needed in order to properly play M
 
 ### Inventory
 
-| Control                | Default Bind  |
+| Action                 | Default Bind  |
 |------------------------|---------------|
 | Drop Selected Item     | q             |
 | Hotbar Slot 1          | 1             |
@@ -70,14 +73,14 @@ The following are the minimum set of controls needed in order to properly play M
 
 ### Multiplayer
 
-| Control                | Default Bind  |
+| Action                 | Default Bind  |
 |------------------------|---------------|
 | List Players           | Tab           |
 | Open Chat              | t             |
 
 ### Miscellaneous
 
-| Control                | Default Bind  |
+| Action                 | Default Bind  |
 |------------------------|---------------|
 | Advancements           | l             |
 | Take Screenshot        | F2            |
